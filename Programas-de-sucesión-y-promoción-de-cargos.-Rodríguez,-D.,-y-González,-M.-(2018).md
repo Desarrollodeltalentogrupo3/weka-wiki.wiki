@@ -6,4 +6,4 @@ Por otro lado, los programas de promoción de cargos permiten reconocer y recomp
 
 En resumen, los programas de sucesión y promoción de cargos son estrategias clave en la gestión del talento y el crecimiento sostenible de las organizaciones, alineando las capacidades de los empleados con las necesidades presentes y futuras de la empresa.
  
-Rodríguez, D., y González, M. (2018). [Gestión del conocimiento, capital intelectual e indicadores aplicados](https://www-ebooks7-24-com.ezproxy.uniminuto.edu/?il=6764) (pp. 87-101). Ediciones Díaz de Santos. https://www.ebooks7.24.com/stage.aspx?il=6764&pg=&ed=
+Rodríguez, D., y González, M. (2018). [Gestión del conocimiento, capital intelectual e indicadores aplicados](https://www-ebooks7-24-com.ezproxy.uniminuto.edu/?il=6764) (pp. 87-101). Ediciones Díaz de Santos. 
