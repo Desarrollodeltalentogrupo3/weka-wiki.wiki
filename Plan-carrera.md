@@ -1,0 +1,2 @@
+Los autores del libro “ Administración de Recursos Humanos ”, Wayne Mondy y Robert Noe, explican que un plan de carrera es “ un proceso continuo por el cual un individuo establece sus metas de carrera e identifica los medios para alcanzarlas. Las carreras individuales y las necesidades organizacionales no son cosas separadas ni diferentes.
+![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/9ff7bb84-292d-4252-850e-bf86428d5204)
