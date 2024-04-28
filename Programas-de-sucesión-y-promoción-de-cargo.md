@@ -9,19 +9,5 @@ Planes de desarrollo individualizados para los empleados identificados [119-123]
 
 Seguimiento y monitoreo del progreso de los empleados en los planes de desarrollo [124-127]
 
-**Programas de promoción de cargo**
-
-Los programas de promoción de cargo buscan desarrollar a los empleados para que puedan asumir mayores responsabilidades y roles de liderazgo dentro de la organización. Estos programas incluyen:
-
-Identificación de puestos con potencial de crecimiento [205-208]
-
-Evaluación de las competencias y habilidades de los empleados [209-213]
-
-Diseño de planes de desarrollo y capacitación [214-220]
-
-Implementación de oportunidades de aprendizaje y experiencia [221-227]
-
-Seguimiento y retroalimentación sobre el progreso de los empleados [228-232]
-
 
 Alles, M. (2009). [Construyendo talento: programas de desarrollo para el crecimiento de las personas y la continuidad de las organizaciones](https://elibro.net/es/ereader/uniminuto/66700?page=120) (113-134; 205-232). Ediciones Granica. https://elibro.net/es/ereader/uniminuto/66700?page=120
