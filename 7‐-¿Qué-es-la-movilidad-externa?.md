@@ -36,7 +36,7 @@ Transferencia: en algunas ocasiones, los colabores son transferidos a nuevos cen
 * Resistencia al cambio
 
 
-**¿Cómo gestionar eficientemente la movilidad interna?**
+**¿Cómo gestionar eficientemente la movilidad externa?**
 
 * Se deben establecer políticas y procedimientos transparentes que sirva como guía para llevar a cabo el proceso de movilidad sin dejar de lado: criterios de selección, procesos de solicitud, aprobación, condiciones laborales, roles y responsabilidad
 * Comunicación: establecer procedimientos claros sobre la importancia de la comunicación en todo el proceso de movilidad, el colaborador no debe tener ninguna duda sobre el proceso 
