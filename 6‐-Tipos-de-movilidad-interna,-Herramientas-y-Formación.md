@@ -1,3 +1,7 @@
+
+![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/0e4b2bbe-635c-4d14-aedd-3aa02bc4ea74)
+Fuente: https://es.linkedin.com/pulse/diferencias-entre-rotaci%C3%B3n-de-personal-y-movilidad-interna-
+
 **Tipos de movilidad interna en las organizaciones**
 
 La movilidad interna se realiza y aplica para procesos diferentes que se adaptan a la necesidad que se tiene en un proceso o actividad, por ende, se cuentan con diferentes tipos de movilidad, las cuales son:
