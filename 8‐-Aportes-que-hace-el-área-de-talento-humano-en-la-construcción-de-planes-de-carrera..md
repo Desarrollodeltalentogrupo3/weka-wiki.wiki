@@ -1,3 +1,7 @@
+
+![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/ec80b8ab-c144-46b9-996d-52ff1f9ed8e5)
+Fuente:https://tecnosoluciones.com/tecnologia-gestion-recursos-humanos/
+
 El área de recursos humanos en todas las organizaciones desempaña un plan fundamental en el desarrollo y crecimiento de este.
 
 Según el autor, David Watkins de Softscape, el talento humano se define el proceso que desarrolla e incorpora nuevos integrantes a la fuerza laboral, y además desarrolla y retiene a un recurso humano existente” (Watkins, 1998).
