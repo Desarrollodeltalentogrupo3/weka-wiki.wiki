@@ -1,4 +1,5 @@
-![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/c458665a-d74f-4e1a-97f5-295833fe385f)
+
+![Captura3](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/ed26f366-2ea2-498f-a6e7-59c1a2ac5ef6)
 
 **Los planes de carrera como oportunidad de desarrollo organizacional-Semana 8**
 
