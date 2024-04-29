@@ -29,4 +29,4 @@ Por lo anterior, el área de recursos humanos debe establecer correctamente la p
 
 Es importante recordar que estos recursos deben ser promovidos desde la alta dirección, dando los recursos económicos y humanos adecuados para realizar una correcta ejecución de dichos planes.
 
-
+María de la Cruz DEL RÍO-RAMA; Claudia Patricia MALDONADO-ERAZO; José ÁLVAREZ-GARCÍA; PaúlOswaldo SARANGO-LALANGUI, 2017, Capital Humano vs Gestión del Talento en las Universidades, https://www.revistaespacios.com/a17v38n55/a17v38n55p29.pdf
