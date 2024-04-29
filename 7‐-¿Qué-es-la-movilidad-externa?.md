@@ -1,5 +1,7 @@
 
-![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/6eb697f7-bc66-4a8b-89ad-777c2b2726c9)
+![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/87387fb2-12c5-4475-9524-54b4e9399abe)
+
+Fuente: nvindi, 2012, https://www.tasadeparo.com/%C2%BFque-es-la-movilidad-laboral.html
 
 
 Se refiere al movimiento que se puede realizar en una organización que incluye el movimiento de departamento o ubicación física fuera de la oficina o centro de mando.
