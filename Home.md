@@ -1,1 +1,14 @@
-Welcome to the weka-wiki wiki!
+**Los planes de carrera como oportunidad de desarrollo organizacional**
+
+
+Diana Paola Berrio Quintana ID: 944906
+Catalina Suárez Calle, ID:940931
+
+Especialización en Gerencia Estratégica de Recursos Humanos, Corporación Universitaria Minuto de Dios
+
+**Desarrollo del Talento Humano en Organizaciones Saludables-NRC-601**
+
+Sr. Elbert Yoang Yepes Solórzano
+
+Mayo, 2024
+***
