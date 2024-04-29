@@ -1,11 +1,11 @@
-**Tipos de movilidad interna en las organizaciones: **
+*** Tipos de movilidad interna en las organizaciones**
 
 La movilidad interna se realiza y aplica para procesos diferentes que se adaptan a la necesidad que se tiene en un proceso o actividad, por ende, se cuentan con diferentes tipos de movilidad, las cuales son:
 
 * **Movilidad horizontal:** cambio de puesto de trabajo o de actividad en el mismo nivel jerárquico
-* **Movilidad vertical: **se realiza un cambio de puesto laboral a uno con mayor responsabilidad y dirección
+* **Movilidad vertical**: **se realiza un cambio de puesto laboral a uno con mayor responsabilidad y dirección
 * **Movilidad geográfica:** se presenta cuando un colaborador es movido nacional o internacionalmente a otro lugar de trabajo
-* * Movilidad temporal: surge cando se requiere un ajuste temporal del puesto de trabajo con el propósito de cerrar una brecha o necesidad. El colaborador debe desempeñar nuevas funciones, habilidades y conocimientos.
+* **Movilidad temporal**: surge cando se requiere un ajuste temporal del puesto de trabajo con el propósito de cerrar una brecha o necesidad. El colaborador debe desempeñar nuevas funciones, habilidades y conocimientos.
 * **Movilidad funcional:** se refiere a cambios de rol o perfil a una misma funcionan a desempeñar.
 * **Movilidad interna por promoción**: cambio o transferencia de posición a un puesto de trabajo similar donde se afecta la jerarquía y se tiene un conjunto diferente de responsabilidades.
 
