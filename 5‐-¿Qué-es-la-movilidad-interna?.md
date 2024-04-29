@@ -1,4 +1,4 @@
-       ![mobilite-interne-1](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/3cd64339-f738-40a9-92bf-c7badee23371)
+![mobilite-interne-1](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/3cd64339-f738-40a9-92bf-c7badee23371)
 
 
 Para comenzar, es indispensable conocer y entender el concepto de “Movilidad interna”, la cual se refiere a la busca que realizan los colaboradores con el propósito de posesionar u obtener un crecimiento profesional para adquirir mejores beneficios para mejorar su experiencia como colaborador.
