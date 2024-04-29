@@ -1,3 +1,7 @@
+
+![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/bee0d47a-e8cd-4f1c-bb60-d621d3b06925)
+
+
 En este espacio, les presentamos información valiosa sobre los aspectos clave relacionados con el desarrollo del talento en organizaciones saludables. Exploraremos temas como el plan de carrera, los programas de sucesión y promoción de cargos, la movilidad interna y externa, así como los aportes que realizan el área de talento humano en la construcción de estos planos.
 
 **Plan de Carrera**
