@@ -12,3 +12,12 @@ Por todo lo anterior, se puede identificar que a lo largo del tiempo y al perman
 * Crecimiento en la jerarquía organizacional
 * Capacitación 
 * Reconocimiento
+
+**¿Por qué es importante establecer una estructura de movilidad interna en las organizaciones?**
+
+* Puede contribuir a la disminución de costos en contratación
+* Aumenta el compromiso de los colaboradores que hacen parte de la movilidad interna
+* Promueve el crecimiento de habilidades y competencias
+* Disminuye la rotación de personal
+* Promueve el liderazgo
+* Aumenta la confianza
