@@ -1,3 +1,8 @@
+
+![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/b43004a9-db2b-476b-ba31-d967a25458fa)
+
+Fuente: https://insurancetrainingcenter.com/resource/career-development-plan/
+
 Los autores del libro "Administración de Recursos Humanos", Wayne Mondy y Robert Noe, explican que un plan de carrera es "un proceso continuo por el cual un individuo establece sus metas de carrera e identifica los medios para alcanzarlas". Este plan de carrera es fundamental para el desarrollo profesional de los empleados, ya que les permite trazar una ruta clara hacia sus objetivos y aspiraciones.
 
 **Alineación entre carrera individual y necesidades organizacionales**
@@ -21,4 +26,3 @@ Un plan de carrera efectivo debe incluir elementos como la evaluación de las fo
 Si bien el plan de carrera es una responsabilidad individual, la organización también desempeña un papel crucial en su desarrollo. Los gerentes y líderes deben proporcionar a los empleados el apoyo, la orientación y los recursos necesarios para que puedan trazar y ejecutar su plan de carrera de manera efectiva. Esto puede incluir ofrecer programas de capacitación, mentorías, y oportunidades de desarrollo profesion
 
 
-![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/9ff7bb84-292d-4252-850e-bf86428d5204)
