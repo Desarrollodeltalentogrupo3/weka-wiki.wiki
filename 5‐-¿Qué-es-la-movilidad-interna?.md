@@ -24,3 +24,5 @@ Por todo lo anterior, se puede identificar que a lo largo del tiempo y al perman
 * Disminuye la rotación de personal
 * Promueve el liderazgo
 * Aumenta la confianza
+
+Randstad México, 2023, Movilidad interna: una estrategia ganar - ganar entre colaboradores y empresa, https://es.linkedin.com/pulse/movilidad-interna-una-estrategia-ganar-entre-colaboradores-jlmic
