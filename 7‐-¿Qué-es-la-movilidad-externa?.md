@@ -1,3 +1,7 @@
+
+![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/6eb697f7-bc66-4a8b-89ad-777c2b2726c9)
+
+
 Se refiere al movimiento que se puede realizar en una organización que incluye el movimiento de departamento o ubicación física fuera de la oficina o centro de mando.
 
 Según el autor Michael Armstrong: En su libro "Handbook of Human Resource Management Practice", Armstrong define la movilidad externa como "la transferencia de empleados desde la organización hacia otras organizaciones".
