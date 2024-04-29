@@ -1,4 +1,4 @@
-*** Tipos de movilidad interna en las organizaciones**
+**Tipos de movilidad interna en las organizaciones**
 
 La movilidad interna se realiza y aplica para procesos diferentes que se adaptan a la necesidad que se tiene en un proceso o actividad, por ende, se cuentan con diferentes tipos de movilidad, las cuales son:
 
