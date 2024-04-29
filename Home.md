@@ -1,8 +1,7 @@
 **Los planes de carrera como oportunidad de desarrollo organizacional**
 
 
-Diana Paola Berrio Quintana ID: 944906
-Catalina Suárez Calle, ID:940931
+Diana Paola Berrio Quintana-ID: 944906 y Catalina Suárez Calle-ID:940931
 
 Especialización en Gerencia Estratégica de Recursos Humanos, Corporación Universitaria Minuto de Dios
 
