@@ -1,3 +1,7 @@
+
+![image](https://github.com/Desarrollodeltalentogrupo3/weka-wiki/assets/168364149/2320148c-afb0-482f-beb1-d2be0c4b808d)
+Fuente:https://fastercapital.com/es/tema/plan-de-sucesi%C3%B3n-y-estrategia-de-salida.html/5
+
 Según el libro "Gestión del conocimiento, capital intelectual e indicadores aplicados" de Rodríguez y González (2018), los programas de sucesión y promoción de cargos son fundamentales para garantizar la continuidad y el desarrollo de talento dentro de una empresa.
 
 Al implementar programas de sucesión, las organizaciones pueden identificar y preparar a empleados con potencial para ocupar posiciones clave en el futuro. Esto no solo asegura una transición suave en roles de liderazgo, sino que también fomenta la retención de talento y el compromiso de los empleados.
