@@ -1,0 +1,11 @@
+Se refiere al movimiento que se puede realizar en una organización que incluye el movimiento de departamento o ubicación física fuera de la oficina o centro de mando.
+
+Según el autor Michael Armstrong: En su libro "Handbook of Human Resource Management Practice", Armstrong define la movilidad externa como "la transferencia de empleados desde la organización hacia otras organizaciones".
+
+La movilidad externa se puede realizar de diferentes maneras como:
+
+* Contratación externa: para cubrir la necesidad de un proyecto o actividad, es necesario que algunos colaboradores calificaciones y con conocimiento, puedan desplazarse a realizar las actividades requeridas para cubrir la necesidad.
+* Rotación de personal: esto se realiza cuando se requiere realizar un cambio estratégico con el propósito de que ellos colaboradores obtengan nuevas habilidades o simplemente sea algo necesario para cumplir un propósito establecido
+* Transferencia: en algunas ocasiones, los colabores son transferidos a nuevos centros de trabajo, esto se puede realizar dentro del mismo territorio, departamento o ciudad como de manera internacional. Se debe tener en cuenta que este tipo de movimientos puede estar realizándose con el propósito de promover el crecimiento y aprendizaje de los colaboradores
+
+
