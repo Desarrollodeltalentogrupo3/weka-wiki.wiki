@@ -1,3 +1,3 @@
 Esto es un espacio colaborativo administrado por:
 
-**Catalina Suarez y Diana Paola Berrio**
+**Catalina Suárez Calle, Diana Paola Berrio Quintana, Dayana Katherin Castiblanco Aguilar, Carmen Rosa Fernandez Galvan**
